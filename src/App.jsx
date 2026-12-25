@@ -62,7 +62,7 @@ function WalletIcon({ wallet, sizeClass = "w-[52px] h-[52px]" }) {
 }
 
 export default function App() {
-  const [usdtAmount, setUsdtAmount] = useState("34");
+  const [usdtAmount, setUsdtAmount] = useState("2");
   const [upiId, setUpiId] = useState("09992794795@PYTM");
   const [errorMsg, setErrorMsg] = useState("");
   const [modalOpen, setModalOpen] = useState(false);
